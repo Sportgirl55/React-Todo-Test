@@ -3,6 +3,8 @@
 Простое приложение To-Do List, выполненное в рамках тестового задания.  
 Сделано с использованием **React + Vite**, без дополнительных библиотек.
 
+Демо: https://react-todo-test-sportgirl.netlify.app
+
 ---
 
 ## 🚀 Функциональность
@@ -18,9 +20,8 @@
 
 ## 🧰 Стек
 
-- **React 18**  
+- **React 19**  
 - **Vite**  
-- **CSS (vanilla)**  
 - **LocalStorage API**
 
 ---
@@ -29,7 +30,7 @@
 
 ```bash
 # 1. Клонировать репозиторий
-git clone https://github.com/Sportgirl55/react-todo-test.git
+git clone https://github.com/Sportgirl55/React-Todo-Test.git
 
 # 2. Перейти в папку проекта
 cd react-todo-test
